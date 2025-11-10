@@ -1,0 +1,84 @@
+.follow-popup-container {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.follow-popup-box {
+  background: var(--card-bg, #fff);
+  color: var(--text-color, #000);
+  border-radius: 12px;
+  padding: 16px 20px 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  width: 300px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.follow-popup-box p {
+  font-size: 15px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.follow-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.follow-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  font-size: 14px;
+}
+
+.follow-btn.github {
+  background-color: #333;
+}
+
+.follow-btn.instagram {
+  background-color: #e1306c;
+}
+
+.follow-btn .icon {
+  font-size: 16px;
+}
+
+/* ✅ Close Icon Fix */
+.close-icon {
+  position: absolute;
+  padding-top: 0px !important;
+  padding-left: 150px !important;
+  background: transparent !important;
+  border: none;
+  font-size: 20px;
+  color: #888;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.close-icon:hover {
+  color: #888;
+  background-color: transparent !important;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
